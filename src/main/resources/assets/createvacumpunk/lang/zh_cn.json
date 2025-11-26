@@ -1,0 +1,15 @@
+{
+  "itemGroup.createvacumpunk": "机械动力:真空朋克",
+  "block.createvacumpunk.coils": "线圈",
+  "block.createvacumpunk.vaccumtube_l": "大型真空管",
+  "block.createvacumpunk.capacitor_l": "大型电容",
+  "block.createvacumpunk.resistor_l": "大型电阻",
+  "block.createvacumpunk.inductorl": "大型电感",
+  "block.createvacumpunk.magnet_l": "大型铁氧体磁体",
+  "block.createvacumpunk.connector": "连接器",
+  "item.createvacumpunk.cable": "电缆",
+  "message.vacumpunk.wire_bound": "已绑定位置: %d, %d, %d",
+  "message.vacumpunk.wire_self_connect": "无法连接到自身",
+  "message.vacumpunk.wire_connected": "连接成功",
+  "message.vacumpunk.wire_invalid_target": "只能连接到另一个连接器"
+}

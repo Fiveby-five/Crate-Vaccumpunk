@@ -1,0 +1,15 @@
+{
+  "itemGroup.createvacumpunk": "Create: Vacuum Punk",
+  "block.createvacumpunk.coils": "Coils",
+  "block.createvacumpunk.vaccumtube_l": "Large Vacuum Tube",
+  "block.createvacumpunk.capacitor_l": "Large Capacitor",
+  "block.createvacumpunk.resistor_l": "Large Resistor",
+  "block.createvacumpunk.inductorl": "Large Inductor",
+  "block.createvacumpunk.magnet_l": "Large Magnet",
+  "block.createvacumpunk.connector": "Connector",
+  "item.createvacumpunk.cable": "Cable",
+  "message.vacumpunk.wire_bound": "Bound position: %d, %d, %d",
+  "message.vacumpunk.wire_self_connect": "Cannot connect to itself",
+  "message.vacumpunk.wire_connected": "Connected successfully",
+  "message.vacumpunk.wire_invalid_target": "Can only connect to another connector"
+}
